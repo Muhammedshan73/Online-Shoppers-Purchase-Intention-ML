@@ -43,5 +43,3 @@ The analysis is based on real-world e-commerce session data and aims to understa
 Among all the models tested, **Support Vector Machine (SVM)** provided the best performance in predicting online shoppers’ purchase intention.
 
 ---
-
-## 📂 Project Structure
